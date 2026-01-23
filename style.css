@@ -1,6 +1,6 @@
 /* Google fonts */
-.poppings-font{
-  font-family: 'Poppins', sans-serif;
+.poppings-font {
+  font-family: "Poppins", sans-serif;
 }
 
 /* .inter-fonts{
@@ -10,66 +10,276 @@
 .manrope-fonts{
   font-family: 'Manrope', sans-serif;
 } */
-    
-/* Shared styles */
-*{
+
+/* =============Shared styles start============ */
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  overflow: hidden;
+  overflow-x: hidden;
 }
 
-/* Nav styles */
-.nav-container{
+.nav-container,
+.banner-container,
+.products-section {
   max-width: 1200px;
   margin: 0 auto;
+}
+
+.section-heading {
+  font-size: 48px;
+  font-weight: 700;
+  color: #3a3a3a;
+}
+
+.section-description {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 28px;
+  color: #3a3a3a;
+  margin-top: 16px;
+  margin-bottom: 16px;
+}
+
+.card-description {
+  font-size: 14px;
+  font-family: "Inter", sans-serif;
+  font-weight: 500;
+  color: #6c6c6c;
+}
+
+.btn {
+  font-size: 16px;
+  font-weight: 600;
+  color: white;
+  background-color: #e02c6d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: none;
+  border-radius: 40px;
+  padding: 10px 24px;
+  cursor: pointer;
+}
+
+/*----------- Nav styles start -------------- */
+.nav-container {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  padding-top: 50px;
+  padding-bottom: 50px;
 }
 
-.brand-name{
+.brand-name {
   font-size: 24px;
   font-weight: 700;
-  color: #3A3A3A;
+  color: #3a3a3a;
 }
 
-.nav-menu{
+.nav-menu {
   display: flex;
   gap: 34px;
 }
 
-.nav-menu a{
+.nav-menu a {
   text-decoration: none;
-  color: #3A3A3A;
+  color: #3a3a3a;
   font-size: 16px;
   font-weight: 600;
 }
 
-.cart-icon-2{
+.hamburger-menu {
+  display: none;
+}
+.cart-icon-2 {
   display: none;
 }
 /* Nav styles end */
+
+/* ---------------Banner styles start---------------- */
+
+.banner-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 70px;
+}
+
+.banner-left,
+.banner-right {
+  max-width: 50%;
+}
+
+/* Banner images style */
+.main-camera {
+  position: absolute;
+  top: 20%;
+  left: 60%;
+}
+/* Banner styles end */
+
+/* Sponsor styles start */
+.sponsor-container {
+  max-width: 1110px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 60px;
+  margin-bottom: 110px;
+  padding: 36px 61px;
+  border-top: 1px solid #aaaaaa;
+  border-bottom: 1px solid #aaaaaa;
+}
+
+.sponsor-container img{
+  max-width: 55px;
+}
+/* Sponsor styles end */
+
+/* -----------------Products styles start---------------- */
+.products-section>h3{
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.products-container{
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.product-card{
+  max-width: 330px;
+  border-radius: 8px;
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img{
+  max-width: 100%;
+}
+
+.card-title{
+  font-size: 28px;
+  font-weight: 600;
+  line-height: 40px;
+  margin-bottom: 6px;
+}
+
+
+.price{
+  font-family: "Inter", sans-serif;
+  font-size: 24px;
+  font-weight:500;
+  line-height: 32px;
+  margin-bottom: 6px;
+}
+
+.ratings i{
+  color: rgb(255, 215, 0);
+  font-size: 18px;
+}
+
+.ratings{
+  font-family: "Roboto", sans-serif;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.product-description{
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 28px;
+}
+
+/* Products styles end */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
 
 /* Mobile responsive */
-@media screen and (max-width: 500px){
+@media screen and (max-width: 500px) {
+  /* ------------Mobile responsive Nav styles start-------------- */
+  .nav-container {
+    max-width: 100%;
+    padding: 16px;
+  }
 
-  /* Mobile responsive Nav styles start */
- .nav-container{
-  max-width: 100%;
-  padding: 16px;
-} 
+  .nav-menu {
+    display: none;
+  }
 
-.nav-menu{
-  display: none;
-}
+  .cart-icon-2 {
+    display: block;
+  }
+  /* Mobile responsive Nav styles end */
 
-.cart-icon-2{
-  display: block;
-}
-/* Mobile responsive Nav styles end */
+  /* ------------Mobile responsive Banner styles start-------------- */
+  .banner-container {
+    flex-direction: column;
+  }
 
+  .banner-left,
+  .banner-right {
+    max-width: 100%;
+  }
+
+  .circle-design,
+  .main-camera {
+    max-width: 90%;
+  }
+
+  .circle-design {
+    position: relative;
+    left: 5%;
+  }
+
+  .main-camera {
+    position: absolute;
+    top: 35%;
+    left: 8%;
+  }
+  /* Mobile responsive Banner styles end */
+
+  /* Mobile responsive Sponsor styles start */
+  .sponsor-container {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+  /* Mobile responsive Sponsor styles end */
+
+  /* Mobile responsive Products styles start */
+  .products-container{
+    grid-template-columns: repeat(1, 1fr);
+  }
+  /* Mobile responsive Products styles end */
 }
