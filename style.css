@@ -1,0 +1,26 @@
+/* Google fonts */
+.poppings-font{
+  font-family: 'Poppins', sans-serif;
+}
+
+.inter-fonts{
+  font-family: 'Inter', sans-serif;
+}
+
+.manrope-fonts{
+  font-family: 'Manrope', sans-serif;
+}
+
+/* Shared styles */
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.brand-name{
+  font-size: 24px;
+  font-weight: 600;
+  color: #3A3A3A;
+  
+}
