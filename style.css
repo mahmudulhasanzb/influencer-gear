@@ -3,24 +3,73 @@
   font-family: 'Poppins', sans-serif;
 }
 
-.inter-fonts{
+/* .inter-fonts{
   font-family: 'Inter', sans-serif;
 }
 
 .manrope-fonts{
   font-family: 'Manrope', sans-serif;
-}
-
+} */
+    
 /* Shared styles */
 *{
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Nav styles */
+.nav-container{
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
 
 .brand-name{
   font-size: 24px;
-  font-weight: 600;
+  font-weight: 700;
   color: #3A3A3A;
-  
+}
+
+.nav-menu{
+  display: flex;
+  gap: 34px;
+}
+
+.nav-menu a{
+  text-decoration: none;
+  color: #3A3A3A;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.cart-icon-2{
+  display: none;
+}
+/* Nav styles end */
+
+
+
+
+/* Mobile responsive */
+@media screen and (max-width: 500px){
+
+  /* Mobile responsive Nav styles start */
+ .nav-container{
+  max-width: 100%;
+  padding: 16px;
+} 
+
+.nav-menu{
+  display: none;
+}
+
+.cart-icon-2{
+  display: block;
+}
+/* Mobile responsive Nav styles end */
+
 }
